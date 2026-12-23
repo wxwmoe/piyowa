@@ -1,0 +1,47 @@
+[server]
+listen = "0.0.0.0:8080"
+origin = "https://clubs.example"
+name = "Piyowa"
+description = "ActivityPub groups"
+default_locale = "en"
+
+[database]
+type = "postgres" # postgres | mysql | sqlite
+host = "postgres"
+port = 5432
+name = "piyowa"
+user = "piyowa"
+# 密码文件的相对路径从配置文件所在目录解析，也可改用 password。
+password_file = "secrets/postgres-password"
+# password = "CHANGE_ME"
+ssl_mode = "prefer"
+# MySQL 默认端口为 3306。SQLite 只保留 type = "sqlite" 和可选的 path。
+# path = "/data/piyowa.db"
+
+[instance]
+timezone = "UTC"
+# data_path = "/data"
+# database_connections = 16
+
+[groups]
+open_registration = true
+create_limit_per_hour = 10
+system_name = "system"
+
+# 同一群的规则按声明顺序判断。
+[[groups.rules]]
+group = "birds"
+type = "user"
+window_hours = 24
+limit = 5
+
+[delivery.concurrency]
+follow = 2
+notice = 2
+announce = 2
+relay = 2
+
+[notices]
+enabled = true
+limit_per_user_24h = 20
+retention_days = 30

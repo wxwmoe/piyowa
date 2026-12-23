@@ -1,0 +1,52 @@
+{
+  "en": {
+    "limit-dupl": "This one is the same as something you already sent to {group} within the last {hours} hours. Only {limit} identical post(s) are allowed, so it was not forwarded (´・ω・｀)",
+    "limit-user": "You have hit the limit of {limit} posts to {group} within {hours} hours. Impressive typing speed! This one takes a little nap, so please come back later ~",
+    "limit-club": "{group} has taken in {limit} posts within {hours} hours and cannot hold any more for now. This one will have to wait a bit ~",
+    "limit-site": "Your instance has sent {limit} posts to {group} within {hours} hours. Everyone rushing in at once would clog things up, so this one waits its turn ~",
+    "create-limit": "This instance has already created all the groups it can this hour, so the one you mentioned cannot open its doors yet. Try calling for it next hour ~",
+    "banned-actor": "Your account has been blocked here, so this one cannot pass your posts on to any group. Nothing you send will be forwarded (´・ω・｀)",
+    "banned-host": "Your instance has been blocked here, so this one cannot pass posts from it on to any group. Nothing sent from there will be forwarded (´・ω・｀)",
+    "banned-club": "You are blocked from {group}, so this one cannot pass your post on to it. Other groups still work (´・ω・｀)"
+  },
+  "ja": {
+    "limit-dupl": "{hours} 時間以内に {group} へ送った内容とかぶっちゃいました！同じ内容は {limit} 件までなので、この投稿は転送していません (´・ω・｀)",
+    "limit-user": "{hours} 時間以内に {group} へ投稿できるのは {limit} 件まで。もう上限に届いちゃったので、この投稿はしばらくお休みです〜",
+    "limit-club": "{group} が {hours} 時間で受け取れる {limit} 件がいっぱいになりました！この投稿は少し待ってからもう一度どうぞ〜",
+    "limit-site": "あなたのサーバーから {group} への投稿が {hours} 時間で {limit} 件に達しました。みんなで一斉に来ると詰まっちゃうので、少しだけお待ちくださいね〜",
+    "create-limit": "このインスタンスで 1 時間に作れるグループがいっぱいになりました！お呼びのグループは今は作れないので、次の 1 時間にまた声をかけてくださいね〜",
+    "banned-actor": "あなたのアカウントはこのサーバーでブロックされています。この投稿はどのグループにも転送できません。これからの投稿も同じです (´・ω・｀)",
+    "banned-host": "あなたのサーバーはこのサーバーでブロックされています。そちらからの投稿はどのグループにも転送できません。この投稿も同じです (´・ω・｀)",
+    "banned-club": "あなたは {group} でブロックされています。この投稿はそのグループへは転送できません。ほかのグループは大丈夫です (´・ω・｀)"
+  },
+  "zh-CN": {
+    "limit-dupl": "这条和你 {hours} 小时内投给 {group} 的内容重复了哦，同样的内容最多只能发 {limit} 条，这条就先不转发啦 (´・ω・｀)",
+    "limit-user": "你在 {hours} 小时内已经向 {group} 投稿 {limit} 条啦，手速太快也是会累的，这条先歇一歇，晚点再来吧 ~",
+    "limit-club": "{group} 在 {hours} 小时内已经收下 {limit} 条投稿，一时半会儿吃不下更多了，这条先放一放，过会儿再来吧 ~",
+    "limit-site": "你所在的实例在 {hours} 小时内向 {group} 投稿 {limit} 条啦，大家一起涌过来会挤爆的，这条先缓一缓 ~",
+    "create-limit": "本站这一小时新建的群组已经排满啦，你提到的群组暂时开不了门，等下一个小时再来叫它吧 ~",
+    "banned-actor": "你的账号已经被本站封禁啦，这条投稿没办法转发给任何群组，之后发来的也一样 (´・ω・｀)",
+    "banned-host": "你所在的实例已经被本站封禁啦，从那边发来的投稿都没办法转发给群组，这条也一样 (´・ω・｀)",
+    "banned-club": "你被 {group} 封禁啦，这条投稿没办法转发给它，其他群组还是可以的 (´・ω・｀)"
+  },
+  "zh-HK": {
+    "limit-dupl": "這篇和你 {hours} 小時內投給 {group} 的內容重複咗喔，同樣的內容最多只能發 {limit} 篇，這篇就先不轉發啦 (´・ω・｀)",
+    "limit-user": "你在 {hours} 小時內已經向 {group} 投稿 {limit} 篇啦，手速太快也是會累的，這篇先歇一歇，遲些再來吧 ~",
+    "limit-club": "{group} 在 {hours} 小時內已經收下 {limit} 篇投稿，一時三刻吃不下更多了，這篇先放一放，過陣子再來吧 ~",
+    "limit-site": "你所在的站點在 {hours} 小時內向 {group} 投稿 {limit} 篇啦，大家一起湧過來會擠爆的，這篇先緩一緩 ~",
+    "create-limit": "本站這一小時開設的群組已經排滿啦，你提到的群組暫時開不了門，等下一個小時再來叫它吧 ~",
+    "banned-actor": "你的帳號已經被本站封鎖咗啦，這篇投稿冇辦法轉發俾任何群組，之後發來的都一樣 (´・ω・｀)",
+    "banned-host": "你所在的站點已經被本站封鎖咗啦，從嗰邊發來的投稿都冇辦法轉發俾群組，這篇都一樣 (´・ω・｀)",
+    "banned-club": "你被 {group} 封鎖咗啦，這篇投稿冇辦法轉發俾佢，其他群組仲係得嘅 (´・ω・｀)"
+  },
+  "zh-TW": {
+    "limit-dupl": "這則和你 {hours} 小時內投給 {group} 的內容重複了喔，同樣的內容最多只能發 {limit} 則，這則就先不轉發啦 (´・ω・｀)",
+    "limit-user": "你在 {hours} 小時內已經向 {group} 投稿 {limit} 則啦，手速太快也是會累的，這則先歇一歇，晚點再來吧 ~",
+    "limit-club": "{group} 在 {hours} 小時內已經收下 {limit} 則投稿，一時半刻吃不下更多了，這則先放一放，等等再來吧 ~",
+    "limit-site": "你所在的站台在 {hours} 小時內向 {group} 投稿 {limit} 則啦，大家一起湧過來會擠爆的，這則先緩一緩 ~",
+    "create-limit": "本站這一小時新增的群組已經排滿啦，你提到的群組暫時開不了門，等下一個小時再來叫它吧 ~",
+    "banned-actor": "你的帳號已經被本站封鎖啦，這則投稿沒辦法轉發給任何群組，之後發來的也一樣 (´・ω・｀)",
+    "banned-host": "你所在的站台已經被本站封鎖啦，從那邊發來的投稿都沒辦法轉發給群組，這則也一樣 (´・ω・｀)",
+    "banned-club": "你被 {group} 封鎖啦，這則投稿沒辦法轉發給它，其他群組還是可以的 (´・ω・｀)"
+  }
+}
